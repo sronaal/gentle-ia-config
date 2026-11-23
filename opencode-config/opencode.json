@@ -742,20 +742,21 @@
         "chunkTimeout": 60000
       }
     },
-    "agentrouter": {
-      "npm": "@ai-sdk/openai-compatible",
-      "name": "AgentRouter",
-      "options": {
-        "baseURL": "https://co.agentrouter.org/v1"
-      },
-      "models": {
-        "step3p5-code-alpha": {
-          "name": "Step 3.5 Code Alpha"
-        }
-      }
-    }
+    "freellmapi": {
+  "npm": "@ai-sdk/openai-compatible",
+  "name": "FreeLLMAPI",
+  "options": {
+    "baseURL": "http://localhost:3001/v1",
+    "apiKey": "freellmapi-971b35aacc58fd3691a89575a722287db7a27a87dec116c0"
   },
-  "model": "agentrouter/step3p5-code-alpha",
-  "share": "disabled"
+  "models": {
+    "auto": { "name": "Auto (router)" },
+    "auto:smart": { "name": "Auto Smart" },
+    "auto:fast": { "name": "Auto Fast" },
+    "auto:balanced": { "name": "Auto Balanced" }
+  }
+}
+  },
+
 }
 
