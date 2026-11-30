@@ -35,3 +35,7 @@ export PATH="$PATH:/home/sronaalz/.local/share/JetBrains/Toolbox/scripts"
 export PATH="$PATH:/home/sronaalz/.lmstudio/bin"
 # End of LM Studio CLI section
 
+
+
+# Added by Antigravity CLI installer
+export PATH="/home/sronaalz/.local/bin:$PATH"
